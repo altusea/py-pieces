@@ -126,7 +126,7 @@ class RhythmicNumberGenerator:
         """详细解释某个数字为什么有韵律"""
         tones = self.get_tone_sequence(num_str)
         opens = self.get_open_sequence(num_str)
-        pinyin = [self.num_properties[d]["name"] for d in num_str]
+        pinyin = [str(self.num_properties[d]["name"]) for d in num_str]
         tone_labels = [self.tone_names[t] for t in tones]
 
         print(f"\n--- 数字分析: {num_str} ---")
